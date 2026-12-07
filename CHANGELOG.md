@@ -4,6 +4,12 @@ All notable changes to Refine (called SpellbookRefresh up to 1.0.0) are listed h
 
 ## Unreleased
 
+## 1.2.5
+
+- Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small
+  quality-of-life addons: in the game's AddOns list it's now under "Zul's Toolkit", and on
+  CurseForge the toolkit shows up as an optional dependency. The addon works as before without it.
+
 ## 1.2.4
 
 - A new icon: the addon list's and the ignored spells window's portrait.

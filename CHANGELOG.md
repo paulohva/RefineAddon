@@ -4,6 +4,11 @@ All notable changes to Refine (called SpellbookRefresh up to 1.0.0) are listed h
 
 ## Unreleased
 
+## 1.2.6
+
+- The icon (in the game's AddOns list and in Zul's Toolkit's window) carries Zul's Toolkit's mark
+  in the bottom-right corner, as on CurseForge.
+
 ## 1.2.5
 
 - Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small

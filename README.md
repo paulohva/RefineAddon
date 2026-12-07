@@ -1,5 +1,7 @@
 # Refine
 
+*Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small quality-of-life addons.*
+
 **Keep your skills up to date, in World of Warcraft: Forever.**
 
 When you learn a new rank at the trainer, your action bars keep the old one. Refine adds a small

@@ -8,6 +8,7 @@
 ## X-Website: https://github.com/paulohva/RefineAddon
 ## X-Curse-Project-ID: 1811602
 ## Category: Zul's Toolkit
+## Group: ZulsToolkit
 ## SavedVariables: RefineDB
 ## IconTexture: Interface\AddOns\Refine\Media\Icon
 

@@ -4,6 +4,11 @@ All notable changes to Refine (called SpellbookRefresh up to 1.0.0) are listed h
 
 ## Unreleased
 
+## 1.2.8
+
+- In the game's AddOns list, with Zul's Toolkit installed, it's listed inside Zul's Toolkit (as Spoken's
+  modules are). It still works on its own: without the toolkit it's listed by itself.
+
 ## 1.2.7
 
 - Zul's Toolkit's mark on the icon is bigger, the same as on CurseForge.
